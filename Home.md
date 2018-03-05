@@ -1,4 +1,4 @@
-Better Run To Dance!
+**Better Run To Dance!**
 
 * `ENREDO`
 ***
@@ -34,4 +34,4 @@ Relaciona-se com a quantidade de scores adquiridas.
 * `JOGO ACABA`
 
 ***
-Quando a quantidade de scores é igual ou inferior a -50 pontos.
+Quando a quantidade de scores for igual ou inferior a -50 pontos.
