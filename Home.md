@@ -8,7 +8,7 @@ Uma jovem garota precisa provar que pode ser tornar uma grande bailarina, mas pa
 * `DIAGRAMA DE NAVEGAÇÃO`
 
 ***
-
+![alt text]()
 
 * `OBJETIVOS ESPECIFICOS`
 
