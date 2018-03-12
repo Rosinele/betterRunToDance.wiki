@@ -1,11 +1,11 @@
 **Better Run To Dance!**
 
-##  * `ENREDO`
+##  `ENREDO`
 ***
 
 Uma jovem garota precisa provar que pode ser tornar uma grande bailarina, mas para isso acontecer ela vai ter que passar por uma série de testes durante sua trajetória. No percorrer de tais testes ela pode enfrentar diversas dificuldades, entre elas o surgimento de machucados durante o percurso, no entanto, é também neste percurso que ela vai coletar objetos que à auxiliarão na conclusão do seu teste ao final de casa fase.
 
-## * `DIAGRAMA DE NAVEGAÇÃO`
+## `DIAGRAMA DE NAVEGAÇÃO`
 
 ***
 ![alt text]()
